@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "UV Protection Sunglasses",
+    "brand": "SunShade",
+    "price": 15,
+    "rating": 4.7,
+    "stock": 10,
+    "description": "Premium UV protection sunglasses designed to block harmful sun rays while keeping your style modern and sharp.",
+    "image": "https://source.unsplash.com/800x800/?sunglasses",
+    "category": "Accessories"
+  },
+  {
+    "id": 2,
+    "name": "Beach Hat",
+    "brand": "SunnyWear",
+    "price": 10,
+    "rating": 4.5,
+    "stock": 8,
+    "description": "Stylish beach hat made with breathable fabric to protect you from sunlight.",
+    "image": "https://source.unsplash.com/800x800/?beach-hat",
+    "category": "Accessories"
+  },
+  {
+    "id": 3,
+    "name": "Summer T-Shirt",
+    "brand": "CoolFit",
+    "price": 20,
+    "rating": 4.6,
+    "stock": 12,
+    "description": "Soft and breathable cotton t-shirt designed for hot summer days.",
+    "image": "https://source.unsplash.com/800x800/?tshirt",
+    "category": "Clothing"
+  },
+  {
+    "id": 4,
+    "name": "Sunscreen SPF50",
+    "brand": "SkinCare",
+    "price": 12,
+    "rating": 4.8,
+    "stock": 15,
+    "description": "High protection SPF50 sunscreen that shields your skin from harmful UV rays.",
+    "image": "https://source.unsplash.com/800x800/?sunscreen",
+    "category": "Skincare"
+  },
+  {
+    "id": 5,
+    "name": "Flip Flops",
+    "brand": "WalkEasy",
+    "price": 8,
+    "rating": 4.3,
+    "stock": 20,
+    "description": "Comfortable and durable flip flops designed for daily summer use.",
+     "image": "https://images.pexels.com/photos/19090/pexels-photo.jpg",
+    "category": "Footwear"
+  },
+  {
+    "id": 6,
+    "name": "Beach Bag",
+    "brand": "CarryAll",
+    "price": 18,
+    "rating": 4.4,
+    "stock": 10,
+    "description": "Spacious and stylish beach bag for summer essentials.",
+    "image": "https://source.unsplash.com/800x800/?beach-bag",
+    "category": "Accessories"
+  },
+  {
+    "id": 7,
+    "name": "Summer Shorts",
+    "brand": "CoolWear",
+    "price": 14,
+    "rating": 4.5,
+    "stock": 18,
+    "description": "Lightweight and breathable summer shorts for comfort.",
+    "image": "https://source.unsplash.com/800x800/?shorts",
+    "category": "Clothing"
+  },
+  {
+    "id": 8,
+    "name": "Straw Beach Hat",
+    "brand": "SunStyle",
+    "price": 11,
+    "rating": 4.6,
+    "stock": 9,
+    "description": "Classic straw beach hat with wide brim for sun protection.",
+    "image": "https://source.unsplash.com/800x800/?straw-hat",
+    "category": "Accessories"
+  },
+  {
+    "id": 9,
+    "name": "Aloe Vera Gel",
+    "brand": "NatureCare",
+    "price": 9,
+    "rating": 4.7,
+    "stock": 14,
+    "description": "Natural aloe vera gel that soothes sunburn and hydrates skin.",
+    "image": "https://source.unsplash.com/800x800/?aloe-vera",
+    "category": "Skincare"
+  },
+  {
+    "id": 10,
+    "name": "Casual Summer Sandals",
+    "brand": "WalkEasy",
+    "price": 16,
+    "rating": 4.4,
+    "stock": 11,
+    "description": "Comfortable and stylish sandals for everyday summer use.",
+    "image": "https://images.unsplash.com/photo-1608256246200-53e8b4f2c2d1?auto=format&fit=crop&w=800&q=80",
+    "category": "Footwear"
+  },
+  {
+    "id": 11,
+    "name": "Cooling Water Bottle",
+    "brand": "HydroCool",
+    "price": 13,
+    "rating": 4.5,
+    "stock": 25,
+    "description": "Insulated bottle that keeps drinks cold for hours.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "category": "Summer Essentials"
+  },
+  {
+    "id": 12,
+    "name": "Beach Towel",
+    "brand": "SoftWave",
+    "price": 17,
+    "rating": 4.6,
+    "stock": 13,
+    "description": "Ultra-soft and absorbent beach towel.",
+    "image": "https://source.unsplash.com/800x800/?beach-towel",
+    "category": "Beach"
+  }
+]
